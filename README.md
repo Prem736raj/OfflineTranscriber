@@ -7,6 +7,8 @@ Private, on-device audio and video transcription for Android.
 
 [Answer coordinator](https://github.com/Prem736raj/OfflineTranscriber/blob/main/app/src/main/java/app/offlinetranscriber/mobile/ask/AskAnswerCoordinator.kt) · [Portfolio](https://prem736raj.github.io/#OfflineTranscriber) · [Report a security concern](SECURITY.md)
 
+<p><img alt="Private transcription" width="23%" src="https://prem736raj.github.io/assets/OfflineTranscriber/01-Private-transcription.png"> <img alt="Whisper model selection" width="23%" src="https://prem736raj.github.io/assets/OfflineTranscriber/02-Whisper-model-selection.png"> <img alt="Audio and video import" width="23%" src="https://prem736raj.github.io/assets/OfflineTranscriber/03-Audio-and-video-import.png"> <img alt="Transcription settings" width="23%" src="https://prem736raj.github.io/assets/OfflineTranscriber/04-Transcription-settings.png"></p>
+
 ## Try it
 
 Use a short, non-sensitive recording. Prepare the required model first, switch to airplane mode and check that transcription and subtitle export work on your device.

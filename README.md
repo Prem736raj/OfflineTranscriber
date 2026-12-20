@@ -1,6 +1,23 @@
 # Offline Transcriber
 
+<!-- project-tour -->
+![Offline Transcriber · Kotlin · C++ · On-device AI](docs/showcase/header.svg)
+
 Private, on-device audio and video transcription for Android.
+
+[Answer coordinator](https://github.com/Prem736raj/OfflineTranscriber/blob/main/app/src/main/java/app/offlinetranscriber/mobile/ask/AskAnswerCoordinator.kt) · [Portfolio](https://prem736raj.github.io/#OfflineTranscriber) · [Report a security concern](SECURITY.md)
+
+## Try it
+
+Use a short, non-sensitive recording. Prepare the required model first, switch to airplane mode and check that transcription and subtitle export work on your device.
+
+## How it works
+
+**Media import → audio decoding → local speech engine → transcript and captions**
+
+The app retrieves evidence from a transcript first. If the device cannot run the enhanced model, a simpler search path can still return relevant text.
+
+<!-- /project-tour -->
 
 Offline Transcriber turns recordings, lectures, meetings, interviews, and videos into searchable transcripts while keeping speech processing on the device after the required model is available.
 

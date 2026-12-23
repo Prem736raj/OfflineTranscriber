@@ -1,25 +1,12 @@
 # Offline Transcriber
 
-<!-- project-tour -->
-![Offline Transcriber · Kotlin · C++ · On-device AI](docs/showcase/header.svg)
+Transcribe audio and video files on Android without sending them to a speech service. Prepare the speech model first, then import a short recording and check the transcript and subtitle export offline. Device performance varies.
 
-Private, on-device audio and video transcription for Android.
+[Transcript answer coordinator](app/src/main/java/app/offlinetranscriber/mobile/ask/AskAnswerCoordinator.kt) · [Security](SECURITY.md)
 
-[Answer coordinator](https://github.com/Prem736raj/OfflineTranscriber/blob/main/app/src/main/java/app/offlinetranscriber/mobile/ask/AskAnswerCoordinator.kt) · [Portfolio](https://prem736raj.github.io/#OfflineTranscriber) · [Report a security concern](SECURITY.md)
+### Screenshots
 
 <p><img alt="Private transcription" width="23%" src="https://prem736raj.github.io/assets/OfflineTranscriber/01-Private-transcription.png"> <img alt="Whisper model selection" width="23%" src="https://prem736raj.github.io/assets/OfflineTranscriber/02-Whisper-model-selection.png"> <img alt="Audio and video import" width="23%" src="https://prem736raj.github.io/assets/OfflineTranscriber/03-Audio-and-video-import.png"> <img alt="Transcription settings" width="23%" src="https://prem736raj.github.io/assets/OfflineTranscriber/04-Transcription-settings.png"></p>
-
-## Try it
-
-Use a short, non-sensitive recording. Prepare the required model first, switch to airplane mode and check that transcription and subtitle export work on your device.
-
-## How it works
-
-**Media import → audio decoding → local speech engine → transcript and captions**
-
-The app retrieves evidence from a transcript first. If the device cannot run the enhanced model, a simpler search path can still return relevant text.
-
-<!-- /project-tour -->
 
 Offline Transcriber turns recordings, lectures, meetings, interviews, and videos into searchable transcripts while keeping speech processing on the device after the required model is available.
 
@@ -128,4 +115,4 @@ A release build fails if those values are not configured, preventing an accident
 
 ## Repository
 
-https://github.com/prem704raj/OfflineTranscriber
+https://github.com/Prem736raj/OfflineTranscriber
